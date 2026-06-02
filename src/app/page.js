@@ -14,7 +14,7 @@ export default function Home() {
           priority
         />
         <div className={styles.intro}>
-          <h1>Firts proyect - Kairos</h1>
+          <h1>PROYECT- KAIROS</h1>
           <p>
             Looking for a starting point or more instructions? Head over to{" "}
             <a
@@ -57,7 +57,7 @@ export default function Home() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Documentation
+            Documentation - CHECK
           </a>
         </div>
       </main>
